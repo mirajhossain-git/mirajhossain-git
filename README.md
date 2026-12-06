@@ -10,8 +10,8 @@ My primary areas of interest include Artificial Intelligence, Machine Learning, 
 
 ### 🎓 Education
 - **Degree:** Bachelor of Science in Computer Science and Engineering (B.Sc. in CSE)
-- **University:** [Your University Name]
-- **Graduation Year:** [Your Graduation Year]
+- **University:** Port City international University
+- **Graduation Year:** 2026
 
 ### 💡 Areas of Interest
 - Artificial Intelligence & Machine Learning
@@ -31,8 +31,8 @@ I am continuously learning and improving my technical skills, exploring emerging
 
 ### 🤝 Let's Connect
 - **GitHub:** https://github.com/mirajhossain-dev
-- **LinkedIn:** [Your LinkedIn Profile]
-- **Email:** [Your Professional Email]
+- **LinkedIn:** https://www.linkedin.com/in/mohammad-miraj-809992438/
+- **Email:** mirajpciu7777@gmail.com
 
 ---
 
